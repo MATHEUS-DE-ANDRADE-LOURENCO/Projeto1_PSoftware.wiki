@@ -3,6 +3,7 @@
 ***
 
 **Nascimento:** 18/02/2005
+**Contato:** math.louren@gmail.com
 
 ***
 ### Experiências 
