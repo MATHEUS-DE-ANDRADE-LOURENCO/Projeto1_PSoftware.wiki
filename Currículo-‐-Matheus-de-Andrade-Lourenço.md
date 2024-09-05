@@ -7,7 +7,7 @@
 ***
 ### Experiências 
 
-##### **Coca-Cola FEMSA:** Estagiário em Análises Financeiras
+**Coca-Cola FEMSA:** Estagiário em Análises Financeiras
 
 Realização de cadastros, validações e apresentações de análises realizadas durante o período, além de participar de treinamentos como Excel, Storytelling e outros.
 
