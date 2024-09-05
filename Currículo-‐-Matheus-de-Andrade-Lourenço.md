@@ -7,7 +7,7 @@
 ***
 ### Experiências 
 
-**Coca-Cola FEMSA:** Estagiário em Análises Financeiras
+> **Coca-Cola FEMSA:** Estagiário em Análises Financeiras
 
 Realização de cadastros, validações e apresentações de análises realizadas durante o período, além de participar de treinamentos como Excel, Storytelling e outros.
 
@@ -15,7 +15,7 @@ Realização de cadastros, validações e apresentações de análises realizada
 
 ### **Habilidades**
 
-##### **Linguagens de Programação**
+> ##### **Linguagens de Programação**
 
 - Python (intermediário) - Análise de Dados, Automação de Tarefas, Inteligência Artificial
 - C (intermediário)
@@ -25,7 +25,7 @@ Realização de cadastros, validações e apresentações de análises realizada
 - VBA (intermediário)
 
 
-##### Demais ferramentas
+> ##### Demais ferramentas
 
 - Excel (avançado)
 - Power BI (básico)
