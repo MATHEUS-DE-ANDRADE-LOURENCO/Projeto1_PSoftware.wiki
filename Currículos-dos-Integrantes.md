@@ -1,1 +1,1 @@
-Welcome to the Projeto1_PSoftware wiki!
+Nessa seção, você encontrará o currículo de cada membro.
