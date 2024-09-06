@@ -1,8 +1,11 @@
 # Currículo 1 - Matheus de Andrade Lourenço
 
 ***
+### **Dados Pessoais** 
 
 **Nascimento:** 18/02/2005
+**Endereço:** Tucuruvi (SP)
+**E-mail:** math.louren@gmail.com
 
 ***
 ### Experiências 
