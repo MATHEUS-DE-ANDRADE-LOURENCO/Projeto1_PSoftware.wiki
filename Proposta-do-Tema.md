@@ -7,6 +7,10 @@ Sabe-se que, atualmente, o número de compras online vem crescendo constantement
 
 ### **Proposta**
 
+O alto custo e a complexidade da hospedagem de servidores são dois dos principais problemas enfrentados por pequenos comerciantes no e-commerce. Muitas vezes, além dos custos de hospedagem do servidor, é necessário contratar especialistas para solucionar problemas como a administração do armazenamento, a garantia da segurança da plataforma e outros desafios que possam surgir durante o funcionamento do servidor.
+
+Esses elementos, combinados com o alto investimento necessário para o desenvolvimento do sistema, sem levar em consideração o investimento no estoque inicial, tornam a entrada no mercado digital extremamente desafiadora. 
+
 Nesse contexto, surge a necessidade de criação de um sistema capaz de automatizar e expandir o E-commerce por dropshipping.
 
 ***
