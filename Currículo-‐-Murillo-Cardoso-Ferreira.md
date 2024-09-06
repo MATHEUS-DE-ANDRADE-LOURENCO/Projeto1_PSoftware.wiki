@@ -2,7 +2,7 @@
 
 ***
 
-#### **Nascimento:** 10/09/2004
+**Nascimento:** 10/09/2004
 
 ***
 ### **Experiências**
