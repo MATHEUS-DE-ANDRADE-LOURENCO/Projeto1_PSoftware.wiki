@@ -40,7 +40,7 @@ Celular: (11) 98505-4755
 - PowerPoint (intermediário)  
 - ServiceNow (intermediário)  
 
-##### **Idiomas**
+### **Idiomas**
 
 - Inglês: intermediário
 - espanhol: básico
