@@ -5,7 +5,7 @@
 **Nascimento:** 10/09/2004
 
 ***
-### **Experiências**
+## **Experiências**
 
 > **Formação Média:** Instituto das Filhas de São José de Vila Matilde
 
@@ -17,9 +17,9 @@ Em processo de formação acadêmica desde JAN/2023 com previsão de término em
 
 ***
 
-### **Habilidades**
+## **Habilidades**
 
-> **Linguagens de Programação**
+> ###**Linguagens de Programação**
 
 - C (Intermediário)
 - Java (Intermediário)
@@ -28,7 +28,7 @@ Em processo de formação acadêmica desde JAN/2023 com previsão de término em
 - SQL (Básico) - Familiaridade com SQL (ORACLE)
 - R (Básico)
 
-> **Demais Ferramentas**
+> ###**Demais Ferramentas**
 
 - AWS (Básico)
 - Linux (Básico)
@@ -37,7 +37,15 @@ Em processo de formação acadêmica desde JAN/2023 com previsão de término em
 
 ***
 
-### **Sobre mim**
+## **Idiomas**
+
+- Inglês (Avançado)
+- Espanhol (Intermediário)
+- Alemão (Básico)
+
+***
+
+## **Sobre mim**
 
 1. Jovem curioso, com vontade de conhecer e entender tudo ao meu redor, buscando compreender como e por quê essas coisas estão relacionadas ao ambiente e à situação em que estou inserido.
 2. Meu objetivo, no futuro, é consolidar meus esforços na área Segurança em um time de EHT, identificando e corrigindo possíveis vulnerabilidades dos sistemas.
