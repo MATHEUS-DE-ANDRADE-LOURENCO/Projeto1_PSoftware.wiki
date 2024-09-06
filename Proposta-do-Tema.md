@@ -7,14 +7,16 @@ Sabe-se que, atualmente, o número de compras online vem crescendo constantement
 
 ### **Proposta**
 
-Nesse contexto, surge a necessidade de criação de um sistema capaz de automatizar e expandir os negócios de pequenos empreendedores, que é capaz de atualizar automaticamente as compras realizadas em suas bases de vendas e realiza uma solicitação de entrega à suas equipes de logística.
+Nesse contexto, surge a necessidade de criação de um sistema capaz de automatizar e expandir o E-commerce por dropshipping.
 
 ***
 
 ## **Processo a ser automatizado**
 
-O software consiste em oferecer uma plataforma online por assinatura que funciona como uma loja virtual, em que seus produtos serão divulgados e disponibilizados para compra com base no estoque disponibilizado pelos empreendedores para vendas online. Os empreendedores terão disponibilidade para venda de produtos através de uma assinatura, enquanto os consumidores poderão adquirir o produto gratuitamente. Quando o cadastro do cliente é realizado, ele poderá ter a opção de utilizar as bases de dados no padrão do sistema, ou cadastrar suas bases de dados de estoque e preços de cada produto, que sofrerá atualizações tanto em situações de compra ou venda quanto em situações de atualização de estoque de forma manual.
+A empresa oferece uma plataforma online por assinatura que funciona como uma loja virtual, onde o empreendedor não precisa manter um estoque físico. Os produtos são fornecidos por parceiros, e o foco fica nas vendas. Quando o cliente faz um pedido, ele é processado pela plataforma, onde o pagamento é realizado e os dados de envio são coletados.
 
-Com isso, na plataforma, o usuário terá acesso a uma variedade de produtos de diversas áreas, que serão cadastrados pela empresa com base no estoque alocado para compras virtuais. Quando a compra é realizada, uma solicitação de preparação do produto é enviada para a respectiva empresa, que deve preparar o envio com base no prazo estipulado pela plataforma. Quando uma compra é atualizada, as bases atualizadas no cadastro são atualizadas automaticamente
+A integração com marketplaces, como o AliExpress, permite que os detalhes do pedido sejam automaticamente enviados ao fornecedor após a confirmação. A loja então compra o produto do fornecedor em nome do cliente, pagando o valor do item e mantendo a margem de lucro.
 
-Quando o envio é realizado, o usuário terá a opção de consultar o status de logística do produto e cancelar ele. Caso o produto seja cancelado, a base disponibilizada será alterada. Nesse contexto, de uma forma automatizada e acessível, o sistema será capaz de realizar vendas e atualizar as bases de dados dos clientes que assinam o uso da plataforma para vendas. 
+O fornecedor envia o produto diretamente ao consumidor final, cuidando de toda a logística de envio. Enquanto isso, a plataforma mantém o cliente informado sobre o status do pedido com atualizações automáticas baseadas nas informações de rastreamento do fornecedor.
+
+A automação também facilita a gestão de pedidos e gera relatórios detalhados de vendas, lucros e outras métricas essenciais para o negócio.
