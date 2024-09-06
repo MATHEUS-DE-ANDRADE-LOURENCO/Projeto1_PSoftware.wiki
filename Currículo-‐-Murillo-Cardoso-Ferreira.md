@@ -19,7 +19,7 @@ Em processo de formação acadêmica desde JAN/2023 com previsão de término em
 
 ## **Habilidades**
 
-> ###**Linguagens de Programação**
+> ### **Linguagens de Programação**
 
 - C (Intermediário)
 - Java (Intermediário)
@@ -28,7 +28,7 @@ Em processo de formação acadêmica desde JAN/2023 com previsão de término em
 - SQL (Básico) - Familiaridade com SQL (ORACLE)
 - R (Básico)
 
-> ###**Demais Ferramentas**
+> ### **Demais Ferramentas**
 
 - AWS (Básico)
 - Linux (Básico)
