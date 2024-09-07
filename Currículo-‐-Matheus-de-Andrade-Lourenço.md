@@ -38,6 +38,16 @@ Realização de cadastros, validações e apresentações de análises realizada
 
 ---
 
+### Idiomas
+
+<p>
+    <img src="https://img.shields.io/badge/Ingl%C3%AAs-4B92DB?style=flat&logo=google-translate&logoColor=white" alt="Inglês" style="display: inline-block; margin-right: 10px;" />
+    <img src="https://img.shields.io/badge/Espanhol-009B77?style=flat&logo=google-translate&logoColor=white" alt="Espanhol" style="display: inline-block; margin-right: 10px;" />
+    <img src="https://img.shields.io/badge/Franc%C3%AAs-0052CC?style=flat&logo=google-translate&logoColor=white" alt="Francês" style="display: inline-block; margin-right: 10px;" />
+</p>
+
+---
+
 ### Sobre Mim
 
 - Na Coca-Cola FEMSA, explorei como aplicar conhecimentos de TI em finanças, especialmente na automação de processos. 🤖
@@ -45,4 +55,5 @@ Realização de cadastros, validações e apresentações de análises realizada
 - Além de tecnologia, sou apaixonado por música e jogos. 🎵🎮
 
 ---
+
 
