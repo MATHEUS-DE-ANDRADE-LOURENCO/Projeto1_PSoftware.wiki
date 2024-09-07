@@ -14,7 +14,8 @@
 
 **Coca-Cola FEMSA**  
 *Estagiário em Análises Financeiras*  
-Realização de cadastros, validações e apresentações de análises realizadas durante o período, além de participar de treinamentos como Excel, Storytelling e outros.
+- Realização de cadastros, validações e apresentações de análises realizadas durante o período.
+- Participação em treinamentos como Excel, Storytelling e outros.
 
 ---
 
@@ -55,5 +56,4 @@ Realização de cadastros, validações e apresentações de análises realizada
 - Além de tecnologia, sou apaixonado por música e jogos. 🎵🎮
 
 ---
-
 
