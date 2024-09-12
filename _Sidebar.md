@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki)
   - [Currículo – Marcelo Luís Simone Lucas](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Curr%C3%ADculo-%E2%80%90-Marcelo-Lu%C3%ADs-Simone-Lucas)
-  - [Currículo – Matheus de Andrade Lourenço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Currículo---Matheus-de-Andrade-Lourenço)
+  - [Currículo – Matheus de Andrade Lourenço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Curr%C3%ADculo---Matheus-de-Andrade-Louren%C3%A7o)
   - [Currículo – Murillo Cardoso Ferreira](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Currículo---Murillo-Cardoso-Ferreira)
   - [Currículo – Pietro Zanaga Neto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Currículo---Pietro-Zanaga-Neto)
 - [Proposta do Tema](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Proposta-do-Tema)
