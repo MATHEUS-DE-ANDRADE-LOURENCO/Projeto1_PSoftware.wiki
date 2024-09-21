@@ -13,3 +13,4 @@
   - [Especificação 1 - Devolução](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Projeto-‐-Especificação-dos-Cenários-dos-casos-de-uso-‐-PRJ-‐ESP‐UC)
   - [Especificação 2 - Inserir Produtos](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-2-‐-Inserir-Produtos-no-Catálogo)
   - [Especificação 3 - Avaliação de Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-3-‐-Avaliação-de-Produto)
+  - [Especialização 4 - Realizar Pedido] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Realizar-Compra)
