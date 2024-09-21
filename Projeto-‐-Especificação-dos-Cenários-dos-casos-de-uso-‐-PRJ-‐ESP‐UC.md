@@ -17,7 +17,8 @@
 | **Regras de Negócio** | RN1, RN2, RN3            |
 | **Pré-condições**   | 1. O Cliente deve estar logado na plataforma do site. <br> 2. O produto já deve ter sido entregue ao cliente. <br> 3. O prazo de devolução deve respeitar as políticas da empresa. |
 | **Pós-condição**    | 1. O Pedido será marcado como devolvido no sistema. <br> 2. O Fornecedor recebe o produto. <br> 3. O Cliente recebe a emissão do reembolso. <br> 4. O Sistema contabiliza a quantidade de pedidos devolvidos daquele item. |
-
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | - |
 
 ### Fluxo Principal:
 
