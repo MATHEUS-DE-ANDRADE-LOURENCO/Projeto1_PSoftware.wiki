@@ -58,6 +58,8 @@
 | 2. O Cliente clica na opção de devolução. | 3. O sistema encontra um erro ao processar a solicitação. |
 | | 4. O sistema exibe uma mensagem pedindo para tentar novamente. |
 
+## **Exemplo de tela de protótipo**
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/934a5b75-4b3f-4985-b3ec-9c70ef0f2ae1" alt="imagem_2024-09-21_181611150" width="350px">
 </div>
