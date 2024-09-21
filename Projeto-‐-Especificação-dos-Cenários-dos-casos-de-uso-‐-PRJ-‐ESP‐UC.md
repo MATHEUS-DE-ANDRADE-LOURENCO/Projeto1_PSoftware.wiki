@@ -1,14 +1,14 @@
+# Dropshipping
 
+## Especificação de Requisitos de Software
 
-**Dropshipping**
+**Versão 1.0**
 
-Especificação de Requisitos de Software 
+**Nome:** Marcelo Luis Simone Lucas 
+**Turma:** 04P  
+**RA:** 10332213
 
-Versão 1.1 
-
-Especificação do Cenário – Devolução
-
-Feito por: Marcelo Lucas - RA: 10332213
+---
 
 **Caso de Uso – Devolução**
 
