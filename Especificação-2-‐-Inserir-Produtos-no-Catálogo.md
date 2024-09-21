@@ -5,7 +5,6 @@
 **Versão 1.0**
 
 **Nome:** Matheus de Andrade Lourenço  
-**Turma:** 04P  
 **RA:** 10419691
 
 ---
