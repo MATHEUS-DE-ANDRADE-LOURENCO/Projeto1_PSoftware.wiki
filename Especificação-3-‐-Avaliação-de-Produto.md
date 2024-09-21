@@ -26,7 +26,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 1. O cliente acessa o site. | 2. O sistema autêntica o login do cliente. |
+| 1. O cliente acessa o aplicativo. | 2. O sistema autêntica o login do cliente. |
 | 3. O cliente acessa o histórico de pedidos. | 4. O sistema mostra o histórico de pedidos. |
 | 5. O cliente seleciona o pedido que deseja avaliar. | 6. O Sistema exibe detalhes do pedido. |
 | 7. O cliente seleciona a opção de avaliar o produto. | 8. O Sistema mostra o formulário de avaliação do produto. |
