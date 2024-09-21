@@ -9,4 +9,4 @@
 - [Proposta do Tema](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Proposta-do-Tema)
 - [Modelo de Casos de Uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Modelo-de-Casos-de-Uso)
 - Especificação dos Modelos de casos de uso
-   -[Especificação 1 - Devolução (Marcelo Luis Simone Lucas)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Projeto-‐-Especificação-dos-Cenários-dos-casos-de-uso-‐-PRJ-‐ESP‐UC)
+    -[Especificação 1 - Devolução (Marcelo Luis Simone Lucas)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Projeto-‐-Especificação-dos-Cenários-dos-casos-de-uso-‐-PRJ-‐ESP‐UC)
