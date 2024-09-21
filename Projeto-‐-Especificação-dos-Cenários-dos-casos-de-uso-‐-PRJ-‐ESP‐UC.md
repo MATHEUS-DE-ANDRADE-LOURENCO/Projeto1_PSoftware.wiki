@@ -46,7 +46,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 7. O Fornecedor analisa o produto devolvido. | 8. O Fornecedor identifica que o produto não está de acordo com o regulamento. |
+| 7. O Fornecedor analisa o produto devolvido e identifica que o produto não está de acordo com o regulamento. | |
 | 9. O Fornecedor envia o produto novamente ao cliente e envia evidência. | 10. O sistema exibe que o item será entregue ao cliente com evidência de mau uso. |
 
 ### Fluxos de Exceção:
