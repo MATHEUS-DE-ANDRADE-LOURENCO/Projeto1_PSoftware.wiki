@@ -15,7 +15,7 @@ Feito por: Marcelo Lucas - Ra: 10332213
 | Identificador | UC002 |
 | :---- | :---- |
 | Nome | Devolução do produto |
-| Atores | Sistema E-commerce, Cliente, Fornecedor, Instituição financeira. |
+| Atores | Cliente, Fornecedor, Instituição financeira. |
 | Sumário |  O cliente inicia a devolução, o sistema processa a solicitação e notifica o fornecedor, que recebe o produto devolvido. O reembolso é então processado pelo sistema.  |
 | Complexidade | Média |
 | Regras de Negócio | R1, R2, R3 |
