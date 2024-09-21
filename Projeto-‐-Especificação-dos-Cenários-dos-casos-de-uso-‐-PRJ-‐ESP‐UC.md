@@ -36,12 +36,3 @@ Feito por: Marcelo Lucas - Ra: 10332213
 | 13. O Fornecedor analisa o produto devolvido. | 14. O Sistema atualiza o status da devolução após a confirmação do recebimento. |
 | 15. O Fornecedor autoriza o reembolso | 16. O Sistema informa a instituição financeira do reembolso |
 | 17. Instituição financeira emite reembolso | 18. O cliente é notificado com a data de previsão e o método de recebimento. |
-
-**Regras de Negócio Casos de Uso**
-
-| Número | Regra de Negócio |
-| :---- | :---- |
-| RN1 | Prazo de devolução: O Cliente deve solicitar a devolução dentro do prazo de 7 dias, ou 90 dias para defeito |
-| RN2 | Condição de produto: O produto precisa estar nas condições em que foi entregue ao cliente. |
-| RN3 | Processamento do reembolso: Existem 10 dias úteis após a confirmação do recebimento do produto devolvido pelo fornecedor. |
-
