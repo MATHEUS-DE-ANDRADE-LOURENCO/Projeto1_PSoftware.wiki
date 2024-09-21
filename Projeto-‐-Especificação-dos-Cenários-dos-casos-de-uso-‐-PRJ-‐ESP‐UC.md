@@ -8,11 +8,11 @@ Versão 1.1
 
 Especificação do Cenário – Devolução
 
-Feito por: Marcelo Lucas - Ra: 10332213
+Feito por: Marcelo Lucas - RA: 10332213
 
 **Caso de Uso – Devolução**
 
-| Identificador | UC002 |
+| Identificador | UC001 |
 | :---- | :---- |
 | Nome | Devolução do produto |
 | Atores | Cliente, Fornecedor, Instituição financeira. |
