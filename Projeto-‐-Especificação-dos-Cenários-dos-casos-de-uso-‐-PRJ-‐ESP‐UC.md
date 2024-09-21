@@ -14,7 +14,7 @@
 | **Atores**          | **Primário:** Sistema E-commerce, Cliente, Fornecedor <br> **Secundário:** Instituição Financeira |
 | **Sumário**         | O cliente inicia a devolução, o sistema processa a solicitação e notifica o fornecedor, que recebe o produto devolvido. O reembolso é então processado pelo sistema. |
 | **Complexidade**    | Média                          |
-| **Regras de Negócio** | RN1, RN2, RN3, RN4             |
+| **Regras de Negócio** | RN1, RN2, RN3            |
 | **Pré-condições**   | 1. O Cliente deve estar logado na plataforma do site. <br> 2. O produto já deve ter sido entregue ao cliente. <br> 3. O prazo de devolução deve respeitar as políticas da empresa. |
 | **Pós-condição**    | 1. O Pedido será marcado como devolvido no sistema. <br> 2. O Fornecedor recebe o produto. <br> 3. O Cliente recebe a emissão do reembolso. <br> 4. O Sistema contabiliza a quantidade de pedidos devolvidos daquele item. |
 
