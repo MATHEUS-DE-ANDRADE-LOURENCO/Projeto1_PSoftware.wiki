@@ -53,4 +53,4 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-||6. Sistema relata o fato e reinicia o passo. |
+||10. Sistema relata o fato e reinicia o passo. |
