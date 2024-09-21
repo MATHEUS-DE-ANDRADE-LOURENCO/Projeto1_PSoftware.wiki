@@ -4,8 +4,7 @@
 
 **Versão 1.0**
 
-**Nome:** Matheus de Andrade Lourenço  
-**RA:** 10419691
+**Feito por:** Matheus de Andrade Lourenço  
 
 ---
 
