@@ -4,9 +4,7 @@
 
 **Versão 1.0**
 
-**Nome:** Marcelo Luis Simone Lucas 
-**Turma:** 04P  
-**RA:** 10332213
+**Feito por:** Marcelo Luis Simone Lucas 
 
 ---
 
