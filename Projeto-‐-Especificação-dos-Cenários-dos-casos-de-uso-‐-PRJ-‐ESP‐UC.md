@@ -16,7 +16,7 @@ Especificação do Cenário – Devolução
 | Atores | Sistema E-commerce, Cliente, Fornecedor, Instituição financeira. |
 | Sumário |  O cliente inicia a devolução, o sistema processa a solicitação e notifica o fornecedor, que recebe o produto devolvido. O reembolso é então processado pelo sistema.  |
 | Complexidade | Média |
-| Regras de Negócio | R1, R2, R3, R4  |
+| Regras de Negócio | R1, R2, R3 |
 | Pré-condições | 1 – Cliente deve estar logado na plataforma do Site 2 – O produto já deve ter sido entregue ao cliente. 3 – O Prazo de devolução deve respeitar o prazo das políticas da empresa. |
 | Pós-condição |  O Pedido vai ser marcado como devolvido no sistema. O Fornecedor recebe o produto O Cliente recebe a emissão do reembolso. O Sistema contabiliza a quantidade de pedidos devolvidos daquele item em específico |
 
