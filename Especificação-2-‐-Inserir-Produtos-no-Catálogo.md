@@ -1,6 +1,6 @@
 # Dropshipping
 
-## Especificação de Requisitos de Software
+## Especificação de casos de uso
 
 **Versão 1.0**
 
