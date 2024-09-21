@@ -57,6 +57,6 @@
 
 ### Exemplo protótipo (Sistema durante o passo 6):
 
-<div align = "center">
-  <img src=![imagem_2024-09-21_181611149](https://github.com/user-attachments/assets/6ba5ae83-e978-433d-9357-984893cd43ba)>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6ba5ae83-e978-433d-9357-984893cd43ba" alt="imagem_2024-09-21_181611149" width="400px">
 </div>
