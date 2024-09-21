@@ -55,7 +55,7 @@
 |-------------------|----------------------|
 ||10. Sistema relata o fato e reinicia o passo. |
 
-### Exemplo protótipo (Sistema durante o passo 6):
+### **Protótipo da funcionalidade** (Sistema durante o passo 6):
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6ba5ae83-e978-433d-9357-984893cd43ba" alt="imagem_2024-09-21_181611149" width="350px">
