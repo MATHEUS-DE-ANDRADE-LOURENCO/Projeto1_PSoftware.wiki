@@ -47,10 +47,10 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 3. Sistema relata o fato e reinicia o passo. |
+||6. Sistema relata o fato e reinicia o passo. |
 
 - **Fluxo de Exceção – Passo 10:** Caso o usuário não informe o preço.
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 3. Sistema relata o fato e reinicia o passo. |
+||6. Sistema relata o fato e reinicia o passo. |
