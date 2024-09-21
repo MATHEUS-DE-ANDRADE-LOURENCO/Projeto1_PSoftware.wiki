@@ -13,7 +13,7 @@
 | **Identificador**   | UC002 - Inserir produtos no catálogo de venda  |
 |---------------------|------------------------------------------------|
 | **Nome**            | Inserir produtos no catálogo de venda          |
-| **Atores**          | Primário: Fornecedor <br> Secundários: Consumidor, Entregador |
+| **Atores**          | **Primário:** Fornecedor <br> **Secundários:** Consumidor, Entregador |
 | **Sumário**         | Permite que novos produtos sejam cadastrados na plataforma e liberados para venda. |
 | **Complexidade**    | Média                                          |
 | **Regras de Negócio** | RN4, RN5                                      |
