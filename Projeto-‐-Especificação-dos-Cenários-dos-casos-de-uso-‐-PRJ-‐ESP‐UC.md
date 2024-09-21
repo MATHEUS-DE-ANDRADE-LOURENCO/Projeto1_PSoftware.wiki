@@ -1,6 +1,6 @@
 # Dropshipping
 
-## Especificação de Requisitos de Software
+## Especificação de casos de uso
 
 **Feito por:** Marcelo Luis Simone Lucas
 
