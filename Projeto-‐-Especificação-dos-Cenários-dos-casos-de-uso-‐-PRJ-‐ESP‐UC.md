@@ -13,7 +13,7 @@
 | Identificador | UC001 |
 | :---- | :---- |
 | Nome | Devolução do produto |
-| Atores | Primários Cliente, Fornecedor // Secundário: Instituição financeira. |
+| Atores | Primários Cliente, Fornecedor <br> Secundário: Instituição financeira. |
 | Sumário |  O cliente inicia a devolução, o sistema processa a solicitação e notifica o fornecedor, que recebe o produto devolvido. O reembolso é então processado pelo sistema.  |
 | Complexidade | Média |
 | Regras de Negócio | R1, R2, R3 |
