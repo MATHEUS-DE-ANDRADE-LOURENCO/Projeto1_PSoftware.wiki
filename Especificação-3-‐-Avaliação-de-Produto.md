@@ -4,7 +4,7 @@
 
 **Versão 1.0**
 
-**Feito por:** [Nome do autor não fornecido no documento]
+**Feito por:** Pietro Zanaga Neto
 
 ---
 
