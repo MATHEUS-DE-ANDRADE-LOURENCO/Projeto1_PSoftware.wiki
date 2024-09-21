@@ -34,29 +34,7 @@
 | 15. O Fornecedor autoriza o reembolso. | 16. O Fornecedor informa a instituição financeira do reembolso. |
 | 17. A Instituição Financeira emite o reembolso. | 18. O Cliente é notificado com uma previsão de tempo para o reembolso. |
 
-### Fluxos Alternativos:
 
-- **Fluxo Alternativo – Passo 6:** Fora do prazo permitido.
-
-| **Ações do Ator** | **Ações do Sistema** |
-|-------------------|----------------------|
-| 7. O Cliente tenta devolver um produto após o prazo permitido. | 8. O sistema verifica que o prazo de devolução foi ultrapassado e exibe uma mensagem informando que a devolução não é permitida. |
-
-- **Fluxo Alternativo – Passo 13:** Produto não conforme o regulamento.
-
-| **Ações do Ator** | **Ações do Sistema** |
-|-------------------|----------------------|
-| 7. O Fornecedor analisa o produto devolvido. | 8. O Fornecedor identifica que o produto não está de acordo com o regulamento. |
-| 9. O Fornecedor envia o produto novamente ao cliente e envia evidência. | 10. O sistema exibe que o item será entregue ao cliente com evidência de mau uso. |
-
-### Fluxos de Exceção:
-
-- **Fluxo de Exceção – Passo 2:** Erro no sistema ao processar a devolução.
-
-| **Ações do Ator** | **Ações do Sistema** |
-|-------------------|----------------------|
-| 2. O Cliente clica na opção de devolução. | 3. O sistema encontra um erro ao processar a solicitação. |
-| | 4. O sistema exibe uma mensagem pedindo para tentar novamente. |
 
 ## **Protótipo da funcionalidade**
 
