@@ -28,7 +28,8 @@
 |-------------------|----------------------|
 | 1. Fornecedor abre a aba de cadastro de produtos. | 2. Sistema apresenta a aba com a primeira parte de preenchimento que deve informar o nome do produto. |
 | 3. Fornecedor preenche o nome do produto no espaço indicado. | 4. Sistema associa o nome do produto a uma categoria de acordo com as palavras-chave e pede para o fornecedor confirmar se o produto se encaixa naquela categoria. |
-| 5. Fornecedor confirma a categoria do produto. | 6. Sistema abre a segunda parte de preenchimento que contém informações de marca do produto e modelo (obrigatório) e outras informações que variam entre as categorias. |
+| 5. Fornecedor confirma a categoria do produto. | 6.Sistema abre a segunda parte de preenchimento, que contém informações de marca do produto e modelo (obrigatório) e outras informações que variam entre as categorias. Além disso, coloca um recado sinalizando a RN5 e pedindo para que o usuário confirme que está cumprindo-a.
+ |
 | 7. Fornecedor preenche as informações. | 8. Sistema verifica se o produto já existe entre os cadastrados pelo fornecedor (RN2). Caso não exista, o sistema exibe a próxima tela para preenchimento do texto e imagens que aparecerão no anúncio. |
 | 9. Fornecedor preenche as informações. | 10. Sistema exibe a aba de preenchimento do preço do produto. |
 | 11. Usuário preenche o preço desejado e confirma. | 12. Sistema anuncia o produto para a venda, sintetiza o produto aos produtos cadastrados pelo respectivo fornecedor, e retorna à tela inicial. |
