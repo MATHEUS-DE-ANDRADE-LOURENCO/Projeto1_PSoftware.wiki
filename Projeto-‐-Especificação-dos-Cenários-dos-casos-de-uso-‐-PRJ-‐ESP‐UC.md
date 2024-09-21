@@ -11,7 +11,7 @@
 | **Identificador**   | UC002 - Devolução do Produto  |
 |---------------------|--------------------------------|
 | **Nome**            | Devolução do Produto           |
-| **Atores**          | Sistema E-commerce, Cliente, Fornecedor, Instituição Financeira |
+| **Atores**          | **Primário: Sistema E-commerce, Cliente, Fornecedor** <br> **Secundário: **Instituição Financeira |
 | **Sumário**         | O cliente inicia a devolução, o sistema processa a solicitação e notifica o fornecedor, que recebe o produto devolvido. O reembolso é então processado pelo sistema. |
 | **Complexidade**    | Média                          |
 | **Regras de Negócio** | RN1, RN2, RN3, RN4             |
