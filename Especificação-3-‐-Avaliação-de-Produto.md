@@ -41,3 +41,11 @@
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
 | 13. O fornecedor rejeita a avaliação. | 14. O sistema informa o cliente que a avaliação foi recusada. |
+
+## **Protótipo da funcionalidade**
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0cc359e0-0556-4071-8e50-3b9b09cadf96" alt="imagem_2024-09-21_181611151" width="350px">
+</div>
+
+
