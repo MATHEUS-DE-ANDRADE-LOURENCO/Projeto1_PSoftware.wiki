@@ -13,7 +13,8 @@
 | **Identificador**   | UC002 - Avaliação do Produto  |
 |---------------------|--------------------------------|
 | **Nome**            | Avaliação do Produto           |
-| **Atores**          | Primário: Cliente  \nSecundários: Sistema E-commerce, Fornecedor |
+| **Atores**          | Primário: Cliente  
+Secundários: Sistema E-commerce, Fornecedor |
 | **Sumário**         | O cliente inicia a publicação de sua avaliação no sistema. O sistema publica a avaliação. Outros clientes podem visualizar a avaliação na página do produto. |
 | **Complexidade**    | Simples                        |
 | **Regras de Negócio** | RN7                           |
