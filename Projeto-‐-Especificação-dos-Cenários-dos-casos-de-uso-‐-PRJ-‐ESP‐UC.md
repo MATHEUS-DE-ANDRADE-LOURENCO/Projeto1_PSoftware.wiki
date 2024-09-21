@@ -24,7 +24,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 1. O Cliente acessa o site. | 2. O sistema autêntica o login do cliente. |
+| 1. O Cliente acessa o aplicativo. | 2. O sistema autêntica o login do cliente. |
 | 3. O Cliente acessa o histórico de pedidos. | 4. O sistema mostra o total de pedidos. |
 | 5. O Cliente seleciona o pedido e clica na opção de devolução. | 6. O sistema exibe os critérios e verifica a disponibilidade para a devolução. |
 | 7. O Cliente confirma a devolução do pedido após o aceite do sistema. | 8. O sistema gera o Código de Autorização de Devolução (RMA). |
