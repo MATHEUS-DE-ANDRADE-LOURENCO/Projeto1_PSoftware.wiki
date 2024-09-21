@@ -7,3 +7,4 @@
   - [Currículo – Pietro Zanaga Neto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Curr%C3%ADculo---Pietro-Zanaga-Neto)
 - [Proposta do Tema](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Proposta-do-Tema)
 - [Modelo de Casos de Uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Modelo-de-Casos-de-Uso)
+- [Projeto - Especificação dos Cenários dos casos de uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Projeto-‐-Especificação-dos-Cenários-dos-casos-de-uso-‐-PRJ-‐ESP‐UC)
