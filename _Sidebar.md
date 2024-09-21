@@ -11,4 +11,4 @@
 - Especificação dos Modelos de casos de uso
   - [Regras de Negócio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Regras-de-Negócio)
   - [Especificação 1 - Devolução (Marcelo)](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Projeto-‐-Especificação-dos-Cenários-dos-casos-de-uso-‐-PRJ-‐ESP‐UC)
-  -[Especificação 2 - Inserir Produtos no catálogo (Matheus)](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-2-‐-Inserir-Produtos-no-Catálogo)
+  -[Especificação 2 - Inserir Produtos (Matheus)](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-2-‐-Inserir-Produtos-no-Catálogo)
