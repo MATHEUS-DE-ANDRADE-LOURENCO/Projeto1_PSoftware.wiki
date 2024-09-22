@@ -7,3 +7,5 @@
 | RN5     | Cadastro de produtos: O fornecedor apenas poderá incluir produtos não existentes em seu catálogo.               |
 | RN6     | Condições de cancelamento: O consumidor apenas poderá cancelar a compra do produto enquanto este ainda não chegar a seu endereço. |
 | RN7     | Avaliação do Produto: A avaliação do produto deve seguir as diretrizes do e-commerce.                           |
+| RN8     | Verificação de estoque: O consumidor só pode finalizar a compra se o produto estiver disponível no estoque.                           |
+| RN9     | Limite de tempo para finalização: O consumidor deve concluir a compra em até 5 horas após adicionar o produto ao carrinho; caso contrário, os itens serão removidos automaticamente.                         |
