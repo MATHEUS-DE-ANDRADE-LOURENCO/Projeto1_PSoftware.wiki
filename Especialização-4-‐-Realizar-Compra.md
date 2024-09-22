@@ -32,3 +32,26 @@
 | 11. O Cliente confirma a compra. | 12. O sistema processa o pagamento com a Instituição Financeira. |
 | 13. A Instituição Financeira aprova o pagamento. | 14. O sistema confirma a compra e notifica o cliente. |
 | 15. O Sistema notifica o fornecedor sobre o pedido. | 16. O Fornecedor processa o envio dos produtos. |
+
+### Fluxos Alternativos:
+
+- **Fluxo Alternativo – Passo 8:** Produto fora de estoque.
+
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 9a. O Sistema informa o cliente que o produto está fora de estoque. | 10a. O Cliente pode escolher: <br> (a) Remover o produto e continuar a compra. <br> (b) Cancelar a compra e sair do processo. |
+
+- **Fluxo Alternativo – Passo 9:** Tempo limite para finalizar a compra expirado.
+
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 10a. O Sistema informa que o tempo para finalização da compra expirou (RN9). | 11a. O carrinho é esvaziado automaticamente, e o cliente é notificado. |
+
+### Fluxos de Exceção:
+
+- **Fluxo de Exceção – Passo 10:** Pagamento recusado pela Instituição Financeira.
+
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 11a. O Sistema informa o cliente sobre a falha no pagamento. | 12a. O Cliente pode: <br> (a) Tentar novamente com outra forma de pagamento. <br> (b) Cancelar a compra. |
+
