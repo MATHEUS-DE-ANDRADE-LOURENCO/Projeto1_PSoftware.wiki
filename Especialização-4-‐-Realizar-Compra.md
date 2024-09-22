@@ -11,14 +11,14 @@
 | **Identificador**   | UC001 - Realizar Compra |
 |---------------------|-------------------------|
 | **Nome**            | Realizar Compra          |
-| **Atores**          | **Primário:** Cliente, Sistema E-commerce, Fornecedor <br> **Secundário:** Instituição Financeira |
+| **Atores**          | **Primário:** Cliente <br> **Secundário:** Instituição Financeira, Sistema E-commerce, Fornecedor  |
 | **Sumário**         | O cliente seleciona produtos no site, escolhe a forma de pagamento e conclui a compra. O sistema processa o pagamento e notifica o fornecedor para envio dos produtos. |
 | **Complexidade**    | Alta                     |
-| **Regras de Negócio** | RN1, RN2, RN5             |
+| **Regras de Negócio** | RN8, RN9          |
 | **Pré-condições**   | 1. O Cliente deve estar logado na plataforma. <br> 2. O Cliente deve ter um método de pagamento válido. <br> 3. O Produto deve estar disponível no estoque. |
 | **Pós-condição**    | 1. O Pedido será registrado no sistema. <br> 2. O Pagamento será processado pela Instituição Financeira. <br> 3. O Cliente receberá a confirmação da compra. <br> 4. O Sistema atualizará o estoque do produto. |
-| **Pontos de Inclusão** | Verificação de limite de crédito do cliente e processamento do pagamento. |
-| **Pontos de Extensão** | Caso o pagamento seja recusado, o cliente será notificado e será sugerida outra forma de pagamento. |
+| **Pontos de Inclusão** | -- -- |
+| **Pontos de Extensão** | -- -- |
 
 ### Fluxo Principal:
 
