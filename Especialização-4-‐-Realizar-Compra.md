@@ -17,8 +17,8 @@
 | **Regras de Negócio** | RN8, RN9          |
 | **Pré-condições**   | 1. O Cliente deve estar logado na plataforma. <br> 2. O Cliente deve ter um método de pagamento válido. <br> 3. O Produto deve estar disponível no estoque. |
 | **Pós-condição**    | 1. O Pedido será registrado no sistema. <br> 2. O Pagamento será processado pela Instituição Financeira. <br> 3. O Cliente receberá a confirmação da compra. <br> 4. O Sistema atualizará o estoque do produto. |
-| **Pontos de Inclusão** | -- -- |
-| **Pontos de Extensão** | -- -- |
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | - |
 
 ### Fluxo Principal:
 
