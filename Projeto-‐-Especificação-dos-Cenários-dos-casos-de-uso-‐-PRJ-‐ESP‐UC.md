@@ -8,7 +8,7 @@
 
 ## Caso de Uso – Devolução do Produto
 
-| **Identificador**   | UC002 - Devolução do Produto  |
+| **Identificador**   | UC001 - Devolução do Produto  |
 |---------------------|--------------------------------|
 | **Nome**            | Devolução do Produto           |
 | **Atores**          | **Primário:** Sistema E-commerce, Cliente, Fornecedor <br> **Secundário:** Instituição Financeira |
