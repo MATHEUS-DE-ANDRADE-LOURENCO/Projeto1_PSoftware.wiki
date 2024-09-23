@@ -10,7 +10,7 @@
 
 ## Caso de Uso – Avaliação do Produto
 
-| **Identificador**   | UC002 - Avaliação do Produto  |
+| **Identificador**   | UC003 - Avaliação do Produto  |
 |---------------------|--------------------------------|
 | **Nome**            | Avaliação do Produto           |
 | **Atores**          | **Primário:** Cliente <br> **Secundários:** Sistema E-commerce, Fornecedor |
