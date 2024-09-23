@@ -8,7 +8,7 @@
 
 ## Caso de Uso – Realizar Compra
 
-| **Identificador**   | UC001 - Realizar Compra |
+| **Identificador**   | UC004 - Realizar Compra |
 |---------------------|-------------------------|
 | **Nome**            | Realizar Compra          |
 | **Atores**          | **Primário:** Cliente <br> **Secundário:** Instituição Financeira, Sistema E-commerce, Fornecedor  |
