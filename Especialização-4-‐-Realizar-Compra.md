@@ -24,7 +24,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 1. O Cliente acessa o site e faz login. | 2. O sistema autentica o login do cliente. |
+| 1. O Cliente acessa o aplicativo. | 2. O sistema autentica o login do cliente. |
 | 3. O Cliente navega pelos produtos. | 4. O sistema exibe os produtos disponíveis e suas informações. |
 | 5. O Cliente seleciona um produto e adiciona ao carrinho. | 6. O sistema verifica a disponibilidade do estoque. |
 | 7. O Cliente vai para o checkout. | 8. O sistema exibe as opções de pagamento. |
