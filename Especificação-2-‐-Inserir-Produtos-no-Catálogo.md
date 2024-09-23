@@ -1,9 +1,6 @@
 # Dropshipping
 
 ## Especificação de casos de uso
-
-**Versão 1.0**
-
 **Feito por:** Matheus de Andrade Lourenço  
 
 ---
@@ -18,7 +15,7 @@
 | **Complexidade**    | Média                                          |
 | **Regras de Negócio** | RN4, RN5                                      |
 | **Pré-condições**   | O fornecedor já deve estar filiado à plataforma |
-| **Pós-condição**    | O produto cadastrado deve estar sintetizado ao banco de dados que contém os produtos vendidos e deve estar disponível para compra do consumidor. |
+| **Pós-condição**    | O produto cadastrado deve estar sintetizado ao banco de dados que contém os produtos vendidos <br> O produto deve estar disponível para compra por parte do consumidor |
 | **Pontos de Inclusão** | - |
 | **Pontos de Extensão** | - |
 
@@ -26,7 +23,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 1. O Fornecedor acessa o aplicativo | 2. O Sistema autentica o login do cliente|
+| 1. O Fornecedor acessa o aplicativo | 2. O Sistema autentica o login|
 | 2. Fornecedor abre a aba de cadastro de produtos. | 3. Sistema apresenta a aba com a primeira parte de preenchimento que deve informar o nome do produto. |
 | 4. Fornecedor preenche o nome do produto no espaço indicado. | 5. Sistema associa o nome do produto a uma categoria de acordo com as palavras-chave e pede para o fornecedor confirmar se o produto se encaixa naquela categoria. |
 | 6. Fornecedor confirma a categoria do produto. | 7.Sistema abre a segunda parte de preenchimento, que contém informações de marca do produto e modelo (obrigatório) e outras informações que variam entre as categorias. Além disso, coloca um recado sinalizando a RN5 e pedindo para que o usuário confirme que está cumprindo-a.|
