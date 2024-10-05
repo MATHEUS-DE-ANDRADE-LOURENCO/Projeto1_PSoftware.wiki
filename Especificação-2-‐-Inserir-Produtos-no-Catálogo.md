@@ -1,21 +1,21 @@
 # Dropshipping
 
 ## Especificação de casos de uso
-**Feito por:** Matheus de Andrade Lourenço  
+**Feito por:** Matheus de Andrade Lourenço
 
 ---
 
-## Caso de Uso – Inserir produtos no catálogo de vendas
+## Caso de Uso – Publicar Catálogo de Produtos
 
-| **Identificador**   | UC002 - Inserir produtos no catálogo de venda  |
+| **Identificador**   | UC002 – Publicar Catálogo de Produtos          |
 |---------------------|------------------------------------------------|
-| **Nome**            | Inserir produtos no catálogo de venda          |
+| **Nome**            | Publicar Catálogo de Produtos                  |
 | **Atores**          | **Primário:** Fornecedor <br> **Secundários:** Consumidor, Entregador |
 | **Sumário**         | Permite que novos produtos sejam cadastrados na plataforma e liberados para venda. |
 | **Complexidade**    | Média                                          |
 | **Regras de Negócio** | RN4, RN5                                      |
 | **Pré-condições**   | O fornecedor já deve estar filiado à plataforma |
-| **Pós-condição**    | O produto cadastrado deve estar sintetizado ao banco de dados que contém os produtos vendidos <br> O produto deve estar disponível para compra por parte do consumidor |
+| **Pós-condição**    | O catálogo de produtos deve estar publicado no portal e disponível para compra. |
 | **Pontos de Inclusão** | - |
 | **Pontos de Extensão** | - |
 
@@ -23,38 +23,40 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 1. O Fornecedor acessa o aplicativo | 2. O Sistema autentica o login|
-| 2. Fornecedor abre a aba de cadastro de produtos. | 3. Sistema apresenta a aba com a primeira parte de preenchimento que deve informar o nome do produto. |
-| 4. Fornecedor preenche o nome do produto no espaço indicado. | 5. Sistema associa o nome do produto a uma categoria de acordo com as palavras-chave e pede para o fornecedor confirmar se o produto se encaixa naquela categoria. |
-| 6. Fornecedor confirma a categoria do produto. | 7.Sistema abre a segunda parte de preenchimento, que contém informações de marca do produto e modelo (obrigatório) e outras informações que variam entre as categorias. Além disso, coloca um recado sinalizando a RN5 e pedindo para que o usuário confirme que está cumprindo-a.|
-| 8. Fornecedor preenche as informações. | 9. Sistema verifica se o produto já existe entre os cadastrados pelo fornecedor (RN2). Caso não exista, o sistema exibe a próxima tela para preenchimento do texto e imagens que aparecerão no anúncio. |
-| 10. Fornecedor preenche as informações. | 11. Sistema exibe a aba de preenchimento do preço do produto. |
-| 12. Usuário preenche o preço desejado e confirma. | 13. Sistema anuncia o produto para a venda, sintetiza o produto aos produtos cadastrados pelo respectivo fornecedor, e retorna à tela inicial. |
+| 1. O Fornecedor acessa o aplicativo. | 2. O Sistema autentica o login do fornecedor. |
+| 3. Fornecedor acessa a aba de Publicação de Catálogo. | 4. Sistema apresenta o catálogo inicialmente vazio, com a opção de adicionar produtos. |
+| 5. Fornecedor seleciona a opção de adicionar produto. | 6. Sistema apresenta aba de cadastro de produto com opções de preenchimento: Marca (opcional), Modelo, Descrição (opcional), Preço, Quantidade em estoque e imagem. |
+| 7. Fornecedor preenche as informações e confirma. | 8. Sistema associa o produto a uma categoria e pede confirmação do fornecedor. |
+| 9. Fornecedor confirma a informação. | 10. Sistema apresenta a RN4 e pede para o fornecedor confirmar que seus produtos não são falsificados. Apresenta também a tela de conclusão do cadastro. |
+| 11. Fornecedor marca a opção referente à RN4 e conclui o cadastro. | 12. Sistema retorna para a aba de catálogo com o novo produto adicionado. |
+| 13. Fornecedor seleciona a opção de publicar catálogo. | 14. Sistema disponibiliza o catálogo publicado para os clientes. |
 
 ### Fluxos Alternativos:
 
-- **Fluxo Alternativo – Passo 9:** Se o produto já foi cadastrado anteriormente.
+- **Fluxo Alternativo – Passo 8:** Caso o fornecedor não esteja de acordo com a categoria fornecida pelo sistema.
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 10. Sistema relata o fato e retorna ao passo 1. |
+| 9. Fornecedor sinaliza que a categoria não corresponde ao esperado. | 10. Sistema apresenta uma tela com todas as categorias e uma barra de busca. |
+| 11. Fornecedor seleciona uma nova categoria. | 12. Sistema prossegue para o passo 10. |
+
+- **Fluxo Alternativo – Passo 11:** Caso o fornecedor não encontre a categoria desejada.
+
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 12. Sistema atribui a categoria "Outros" e avança para o passo 10. |
 
 ### Fluxos de Exceção:
 
-- **Fluxo de Exceção – Passo 8:** Caso o usuário prossiga sem preencher informações obrigatórias.
+- **Fluxo de Exceção – Passo 6:** Caso o usuário tente publicar um catálogo sem produtos.
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-||9. Sistema relata o fato e reinicia o passo. |
+| - | 4. Sistema relata que não é possível avançar e reinicia o passo. |
 
-- **Fluxo de Exceção – Passo 11:** Caso o usuário não informe o preço.
+- **Fluxo de Exceção – Passo 6:** Caso o usuário não forneça informações obrigatórias no cadastro do produto.
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-||11. Sistema relata o fato e reinicia o passo. |
+| - | 3. Sistema informa que os campos não preenchidos são obrigatórios e reinicia o passo. |
 
-### **Protótipo da funcionalidade** (Sistema durante o passo 6):
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/6ba5ae83-e978-433d-9357-984893cd43ba" alt="imagem_2024-09-21_181611149" width="350px">
-</div>
