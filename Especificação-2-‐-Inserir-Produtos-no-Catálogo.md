@@ -60,6 +60,6 @@
 |-------------------|----------------------|
 | - | 3. Sistema informa que os campos não preenchidos são obrigatórios e reinicia o passo. |
 
-<div align="center>
+<div align="center">
 ![imagem_2024-10-05_201300374](https://github.com/user-attachments/assets/63d1f3d6-7373-4661-a335-2d7c158a88ef)
 <\div>
