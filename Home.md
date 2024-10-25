@@ -7,6 +7,7 @@
 > - Marcelo Luis Simone Lucas - 10332213
 > - Murillo Cardoso Ferreira - 10418082
 > - Pietro Zanaga Neto - 10418574
+
 **Turma:** 04P
 
 **Disciplina:** Projeto de Software - Professora Ana Claudia Rossi
