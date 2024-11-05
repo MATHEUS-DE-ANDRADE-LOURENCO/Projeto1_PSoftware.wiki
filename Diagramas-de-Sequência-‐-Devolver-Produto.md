@@ -3,5 +3,5 @@
 **Feito por:** Marcelo Luis Simone Lucas
 
 ---
-![image](https://github.com/user-attachments/assets/5654fa80-59fa-40eb-a0c9-c6e2797c528d)
+![image](https://github.com/user-attachments/assets/28e215e2-4f45-4e2c-867d-03e0b0c5e706))
 
