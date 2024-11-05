@@ -15,4 +15,8 @@
   - [Especificação 3 - Avaliação de Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-3-‐-Avaliação-de-Produto)
   - [Especialização 4 - Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especialização-4-‐-Realizar-Compra)
 - [Diagrama de Classes de Domínio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes)
-- [Diagramas de Sequência](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagramas-de-Sequência)
+- Diagramas de Sequência
+  - [Diagrama de Sequência (Marcelo)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagramas-de-Sequência-(Marcelo))
+  - [Diagrama de Sequência (Matheus)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Matheus))
+  - [Diagrama de Sequência (Murillo)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Murillo))
+  - [Diagrama de Sequência (Pietro)] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Pietro))
