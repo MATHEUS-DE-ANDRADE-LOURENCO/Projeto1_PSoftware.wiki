@@ -15,3 +15,4 @@
   - [Especificação 3 - Avaliação de Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-3-‐-Avaliação-de-Produto)
   - [Especialização 4 - Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especialização-4-‐-Realizar-Compra)
 - [Diagrama de Classes de Domínio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes)
+- [Diagramas de Sequência](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagramas-de-Sequência)
