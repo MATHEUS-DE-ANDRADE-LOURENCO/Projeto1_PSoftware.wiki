@@ -11,14 +11,12 @@
 | **Identificador**   | UC001 - Devolução do Produto  |
 |---------------------|--------------------------------|
 | **Nome**            | Devolução do Produto           |
-| **Atores**          | **Primário:** Sistema E-commerce, Cliente, Fornecedor <br> **Secundário:** Instituição Financeira |
-| **Sumário**         | O cliente inicia a devolução. O sistema processa a solicitação, notifica o fornecedor, onde recebe o produto devolvido e realiza uma análise que é enviada ao sistema. O reembolso é processado pela instituição financeira após a verificação do sistema. |
+| **Atores**          | **Primário:** Sistema E-commerce, Cliente, Fornecedor, Entregador <br> **Secundário:** Instituição Financeira |
+| **Sumário**         | O cliente inicia a devolução; o sistema processa a solicitação e notifica o fornecedor, que recebe o produto e realiza uma análise. Após a verificação do sistema, o reembolso é processado pela instituição financeira. |
 | **Complexidade**    | Média                          |
 | **Regras de Negócio** | RN1, RN2, RN3            |
 | **Pré-condições**   | 1. O Cliente deve estar logado na plataforma do site. <br> 2. O produto já deve ter sido entregue ao cliente. <br> |
 | **Pós-condição**    | 1. O Sistema marca o pedido como devolvido. <br> 2. O Sistema gera uma transação de reembolso. <br> 3. O Sistema contabiliza a quantidade de pedidos devolvidos daquele item.|
-| **Pontos de Inclusão** | - |
-| **Pontos de Extensão** | - |
 
 ### Fluxo Principal:
 
@@ -27,12 +25,13 @@
 | 1. O Cliente acessa o aplicativo. | 2. O sistema autêntica o login do cliente. |
 | 3. O Cliente acessa o histórico de pedidos. | 4. O sistema exibe a lista de pedidos do cliente. |
 | 5. O Cliente seleciona o pedido e clica na opção de devolução. | 6. O sistema exibe os critérios para devolução e verifica a disponibilidade. |
-| 7. O Cliente confirma a devolução do pedido após o aceite do sistema. | 8. O sistema gera e exibe o Código de autorização de Devolução (RMA). |
-| 9. O Cliente envia o produto de volta conforme as instruções fornecidas. | 10. O sistema notifica o fornecedor sobre a devolução pendente e atualiza o status de devolução como "aguardando entrega". |
-| 11. O fornecedor recebe o produto devolvido e confirma o recebimento no sistema.  | 12. O sistema atualiza o status da devolução após a confirmação do recebimento do produto pelo fornecedor. |
-| 13. O Fornecedor realiza uma analise da condição do produto e envia ao sistema | 14. O sistema processa a análise do produto conforme as regras definidas, o sistema autoriza o reembolso e solicita à instituição financeira a emissão da transação.|
-| 15. A instituição financeira processa o estorno e envia essas informações ao sistema. | 16. O sistema notifica o cliente com a previsão do reembolso e o método de recebimento. |
-| 17. O Cliente recebe o reembolso conforme o informado pelo sistema. |  |  
+| 7. O Cliente confirma a devolução do pedido após o aceite do sistema. | 8. O sistema gera o Código de Autorização de Devolução (RMA) e agenda a solicitação para o entregador com o dia previsto de retirada, em seguida, exibe o RMA e a data de retirada para o Cliente.|
+| 9. O Cliente entrega o produto para o entregador conforme as instruções fornecidas. | |
+| 10. O Entregador confirma a coleta do produto no sistema.  | 11. O sistema atualiza o status da devolução para "Produto em transporte" e notifica o fornecedor. |
+| 12. O Entregador entrega o produto ao fornecedor e confirma a entrega no sistema.| 13. O sistema atualiza o status de devolução para "Aguardando análise do fornecedor". |
+| 14. O Fornecedor realiza uma analise da condição do produto e envia ao sistema | 15. O sistema processa a análise do produto conforme as regras definidas, o sistema autoriza o reembolso e solicita à instituição financeira a emissão da transação.|
+| 16. A instituição financeira processa o estorno e envia essas informações ao sistema. | 17. O sistema notifica o cliente com a previsão do reembolso e o método de recebimento. |
+| 18. O Cliente recebe o reembolso conforme o informado pelo sistema. |  |  
 
 
 ### Fluxos Alternativos:
@@ -41,7 +40,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 5. O Cliente seleciona o pedido e clica na opção de devolução. | 6. O sistema analise e identifica que o prazo de devolução foi ultrapassado. |
+| 5. O Cliente seleciona o pedido e clica na opção de devolução. | 6. O sistema analisa e identifica que o prazo de devolução foi ultrapassado. |
 |  | 7. O sistema exibe uma mensagem ao cliente, informando que a devolução não é permitida devido ao prazo expirado. |
 | 8. O cliente não consegue prosseguir com a devolução. |  |
 
@@ -49,12 +48,12 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 |-------------------|----------------------|
-| 13. O fornecedor realiza uma análise da condição do produto e envia os resultados ao sistema. | 14. O sistema processa a análise do produto conforme as regras definidas, o sistema não autoriza o reembolso e atualiza o status de devolução como "devolução rejeitada". |
+| 13. O fornecedor realiza uma análise da condição do produto e envia os resultados ao sistema. | 14. O sistema processa a análise do produto conforme as regras definidas, o sistema não autoriza o reembolso e atualiza o status de devolução como "Reembolso rejeitado". |
 |  | 15. O sistema exibe ao cliente o motivo da rejeição, incluindo as evidências fornecidas pelo fornecedor. |
 |  | 16. O sistema exibe ao fornecedor as instruções sobre como enviar o produto de volta ao cliente e atualiza o status de acompanhamento para "pendente envio". |
-| 17. O fornecedor envia o produto de volta ao cliente. | 18. O sistema atualiza o status de acompanhamento para "produto enviado". |
-|  | 19. O sistema atualiza o status de acompanhamento quando o cliente recebe o produto. |
-|  | 20. O sistema atualiza o status de devolução como "encerrado". |
+| 17. O Fornecedor entrega o produto ao Entregador. | 18. O sistema atualiza o status de acompanhamento para "produto enviado". |
+| 19. O Entregador realiza a entrega do produto ao cliente e confirma a entrega no sistema.| 20. O sistema atualiza o status de acompanhamento para "Produto entregue". |
+|  | 21. O sistema atualiza o status de devolução como "encerrado". |
 
 ### Fluxos de Exceção:
 
