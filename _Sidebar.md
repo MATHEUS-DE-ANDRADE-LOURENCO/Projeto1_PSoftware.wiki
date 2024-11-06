@@ -11,7 +11,7 @@
 - Especificação dos Modelos de casos de uso
   - [Regras de Negócio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Regras-de-Negócio)
   - [Especificação 1 - Devolução](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-1-‐-Devolução-do-Produto)
-  - [Especificação 2 - Inserir Produtos](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-2-‐-Inserir-Produtos-no-Catálogo)
+  - [Especificação 2 - Publicar Catálogo](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-2-‐-Inserir-Produtos-no-Catálogo)
   - [Especificação 3 - Avaliação de Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especificação-3-‐-Avaliação-de-Produto)
   - [Especialização 4 - Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Especialização-4-‐-Realizar-Compra)
 - [Diagrama de Classes de Domínio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes)
