@@ -21,7 +21,7 @@
   - [Diagrama de Sequência Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Murillo))
   - [Diagrama de Sequência Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Pietro))
 - Diagramas de Sequência Detalhados
-  - [Diagrama de Sequência Devolver Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagramas-de-Sequência‐Devolver-Produto) 
+  - [Diagrama de Sequência Devolver Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagramas-de-Sequência-‐-Devolver-Produto-‐-Detalhado) 
   - [Diagrama de Sequência Publicar Catálogo](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-Detalhado-‐-Publicar-Catálogo)
   - [Diagrama de Sequência Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Murillo))
   - [Diagrama de Sequência Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Pietro))
