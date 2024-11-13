@@ -3,5 +3,6 @@
 **Feito por:** Marcelo Luis Simone Lucas
 
 ---
-![image](https://github.com/user-attachments/assets/28e215e2-4f45-4e2c-867d-03e0b0c5e706))
+![DiagramaDeSequência entrega](https://github.com/user-attachments/assets/c16b424e-4f0d-4e06-9d96-1f55eff3d4ca)
 
+Caso queira ver no Drawio: https://drive.google.com/file/d/1OtIMZzvdKI-ypUr1rciqYSrqfLMudj_-/view?usp=sharing
