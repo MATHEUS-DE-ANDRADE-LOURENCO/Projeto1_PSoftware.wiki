@@ -29,4 +29,4 @@
     - [Diagrama de Classes de Projeto Devolver Produto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-‐-Devolver-Pedido) 
   - [Diagrama de Classes de Projeto Publicar Catálogo](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-de-Projeto:-Publicar-Catálogo)
   - [Diagrama de Classes de Projeto Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Murillo))
-  - [Diagrama de Classes de Projeto Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Sequência-(Pietro))
+  - [Diagrama de Classes de Projeto Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-(Pietro))
