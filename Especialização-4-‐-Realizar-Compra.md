@@ -26,7 +26,7 @@
 |-------------------|----------------------|
 | 1. O Cliente acessa o aplicativo. | 2. O sistema autentica o login do cliente. |
 | 3. O Cliente navega pelos produtos. | 4. O sistema exibe os produtos disponíveis e suas informações. |
-| 5. O Cliente seleciona um produto e adiciona ao carrinho. | 6. O sistema verifica a disponibilidade do estoque. |
+| 5. O Cliente seleciona um ou mais produtos e adiciona-os ao carrinho até que esteja satisfeito. | 6. O sistema verifica a disponibilidade do estoque. |
 | 7. O Cliente vai para o checkout. | 8. O sistema exibe as opções de pagamento. |
 | 9. O Cliente escolhe a forma de pagamento (ex: Cartão de Crédito, Pix). | 10. O sistema verifica os dados de pagamento. |
 | 11. O Cliente confirma a compra. | 12. O sistema processa o pagamento com a Instituição Financeira. |
