@@ -4,7 +4,7 @@
 
 ---
 
-(imagem)
+![DiagramaSequenciaRealizarCompra-DiagramaSequenciaDetalhado drawio](https://github.com/user-attachments/assets/85d0be91-1ddd-45f5-80d5-f91d321d6153)
 
 ---
 
