@@ -8,4 +8,4 @@
 
 ---
 
-Link para uma melhor visualização do Diagrama de Sequência Inicial: https://drive.google.com/file/d/1H5O1m5GUmE3kYGkw4fyK7ki3CRMM7C10/view
+Link para uma melhor visualização do Diagrama de Sequência Detalhado: https://drive.google.com/file/d/1H5O1m5GUmE3kYGkw4fyK7ki3CRMM7C10/view
