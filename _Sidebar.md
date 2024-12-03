@@ -35,3 +35,4 @@
     - [Diagrama de casos de uso - reavaliação - Pietro](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Modelo-de-casos-de-uso-%E2%80%90-reavalia%C3%A7%C3%A3o-de-entrega-%E2%80%90-Pietro)
     - [Especificação do caso de uso - reavaliação - Pietro](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Espedifica%C3%A7%C3%A3o-de-caso-de-uso-%E2%80%90--reavalia%C3%A7%C3%A3o-%E2%80%90-pietro)
     - [Diagrama de sequencia inicial- reavaliação - Pietro](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-sequencia-inicial-%E2%80%90-reavalia%C3%A7%C3%A3o-%E2%80%90-Pietro)
+    - [Diagrama de sequencia detalhado - reavaliação - Pietro] (https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-sequencia-detalhado-%E2%80%90-reavalia%C3%A7%C3%A3o-%E2%80%90-pietro)
