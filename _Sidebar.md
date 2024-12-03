@@ -32,3 +32,4 @@
   - [Diagrama de Classes de Projeto Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-(Pietro))
 - Reavaliação de entregas (Pietro)
  - [Diagrama de classes de dominio](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-classes-reavalia%C3%A7%C3%A3o-%E2%80%90-Pietro)
+ - [Diagrama de casos de uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Modelo-de-casos-de-uso-%E2%80%90-reavalia%C3%A7%C3%A3o-de-entrega-%E2%80%90-Pietro)
