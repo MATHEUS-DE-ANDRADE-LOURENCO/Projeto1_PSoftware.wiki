@@ -31,4 +31,4 @@
   - [Diagrama de Classes de Projeto Realizar Compra](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-de-Projetos-(Murillo))
   - [Diagrama de Classes de Projeto Avaliação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-Classes-(Pietro))
 -Reavaliação de entregas (Pietro)
- - [Diagrama de classes projeto]https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-classes-reavalia%C3%A7%C3%A3o-%E2%80%90-Pietro
+ - [Diagrama de classes de dominio]https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/Projeto1_PSoftware/wiki/Diagrama-de-classes-reavalia%C3%A7%C3%A3o-%E2%80%90-Pietro
