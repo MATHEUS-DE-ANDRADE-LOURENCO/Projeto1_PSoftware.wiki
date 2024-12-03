@@ -4,8 +4,8 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/85b5ced9-42de-41f2-a97e-925bf788cb4b)
+![image](https://github.com/user-attachments/assets/31afad5c-4ed1-4929-8d75-322cd40aab1e)
 
 ---
 
-Link para uma melhor visualização do Diagrama de Sequência Inicial: https://drive.google.com/file/d/1H5O1m5GUmE3kYGkw4fyK7ki3CRMM7C10/view
+Link para uma melhor visualização do Diagrama de Sequência Inicial: https://drive.google.com/file/d/1WilWB3450R5mr9sFP8s3NFKuYZ-zZMfs/view?usp=sharing
