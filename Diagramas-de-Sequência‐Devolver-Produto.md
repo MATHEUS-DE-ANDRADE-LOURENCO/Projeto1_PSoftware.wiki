@@ -4,5 +4,5 @@
 
 ---
 
-![Diagramas de Sequência DetalhadosFinal1](https://github.com/user-attachments/assets/adda81e1-11a5-4902-ac4b-c2f29db289e3)
+![image](https://github.com/user-attachments/assets/42462ab8-c064-4c07-8d58-46be829533a1)
 
